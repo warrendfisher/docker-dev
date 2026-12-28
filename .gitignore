@@ -1,0 +1,8 @@
+reference/
+.gitconfig
+.gitconfig-personal
+secrets/
+certs/
+.env
+*.pem
+*.key
