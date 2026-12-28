@@ -1,0 +1,2 @@
+[includeIf "gitdir/i:C:/Dev/docker-dev/"]
+    path = C:/Dev/docker-dev/.gitconfig-personal
